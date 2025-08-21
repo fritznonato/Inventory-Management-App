@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Inventory Management</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.3/css/bulma.min.css">
+    <style>
+        .container {
+            max-width: 800px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="title is-2">Current Inventory</h1>
+
+        <div class="box">
+            <form id="add-product-form" class="field has-addons">
+                <div class="control">
+                    <input type="text" id="product-name" class="input" placeholder="Product Name" required>
+                </div>
+                <div class="control">
+                    <input type="number" id="product-quantity" class="input" placeholder="Quantity" required>
+                </div>
+                <div class="control is-expanded">
+                    <textarea id="product-description" class="textarea" placeholder="Product Description(Optional)"></textarea>
+                </div>
+                <div class="control">
+                    <button type="submit" class="button is-primary">Add Product</button>
+                </div>
+            </form>
+        </div>
+
+        <ul id="product-list" class="mt-4"></ul>
+        <div id="message-area" class="notification"></div>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>
+
